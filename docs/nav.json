@@ -1,6 +1,8 @@
 [
-  { "group": { "en": "Start here", "pt": "Comece aqui" }, "pages": ["home", "install", "panel"] },
-  { "group": { "en": "Vehicles", "pt": "Veículos" }, "pages": ["garage", "patriot"] },
-  { "group": { "en": "Features", "pt": "Features" }, "pages": ["convoy", "copilot", "driver-tests", "crew", "ground-landing", "at-bullets", "air-support", "supply-route", "mod-manager", "performance", "steep-shot-guard", "photo-mode", "blow-bridges", "ai-commander"] },
-  { "group": { "en": "In the field", "pt": "Em campo" }, "pages": ["playing", "troubleshooting"] }
+  { "group": { "en": "Start here", "pt": "Comece aqui" }, "pages": ["home", "install", "panel", "playing"] },
+  { "group": { "en": "Vehicles and aircraft", "pt": "Veículos e aeronaves" }, "pages": ["garage", "air-support", "patriot"] },
+  { "group": { "en": "Command", "pt": "Comando" }, "pages": ["convoy", "copilot", "crew", "ai-commander", "ground-landing", "supply-route"] },
+  { "group": { "en": "Battlefield", "pt": "Campo de batalha" }, "pages": ["blow-bridges", "at-bullets", "steep-shot-guard"] },
+  { "group": { "en": "Tools", "pt": "Ferramentas" }, "pages": ["performance", "mod-manager", "photo-mode", "driver-tests"] },
+  { "group": { "en": "Help", "pt": "Ajuda" }, "pages": ["troubleshooting"] }
 ]

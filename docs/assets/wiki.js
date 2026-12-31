@@ -80,7 +80,9 @@
         const rows = [];
         for (; i < L.length && /^\|/.test(L[i]); i++) rows.push(L[i].replace(/^\||\|\s*$/g, "").split("|").map((c) => inline(c.trim())));
         out.push('<div class="wide"><table><thead><tr>' + rows[0].map((c) => "<th>" + c + "</th>").join("") + "</tr></thead><tbody>" +
-          rows.slice(2).map((r) => "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>");
+          rows.slice(2).map((r) => r.slice(1).every((c) => !c.trim())       // a row with nothing but its first cell heads a group
+            ? '<tr class="group"><td colspan="' + r.length + '">' + r[0] + "</td></tr>"
+            : "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>");
       } else if ((m = /^!\[([^\]]*)\]\(([^)]+)\)\s*$/.exec(l))) {
         out.push(figure(m[1], m[2]));
         i++;
