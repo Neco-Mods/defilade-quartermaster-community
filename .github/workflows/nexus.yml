@@ -1,0 +1,48 @@
+# A release on GitHub goes to Nexus Mods as a new version of the mod's main file, with its changelog (Nexus's Upload API, v3, beta; its official action).
+# Made by tools/community/publish.py from tools/community/workflows/nexus.yml: change it there. The page's description is not in the API: pasted by hand.
+name: Nexus Mods
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The release to send again, e.g. v0.3.0"
+        required: true
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: The key is there
+        env:
+          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "::error::No NEXUSMODS_API_KEY among this repository's secrets"; exit 1; fi
+      - name: The zip and the changelog of the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          gh release download "$TAG" -R "${{ github.repository }}" -p 'quartermaster-*.zip' -D .
+          echo "FILE=$(ls quartermaster-*.zip | head -1)" >> "$GITHUB_ENV"
+          echo "VERSION=${TAG#v}" >> "$GITHUB_ENV"
+          # Nexus's changelog: one plain line for each point of the release's notes, what is known left out
+          gh release view "$TAG" -R "${{ github.repository }}" --json body -q .body | awk '/^### Known/ {exit} /^- /' | sed -E 's/^- //; s/\*\*//g; s/\*//g; s/`//g' > notes.txt
+          { echo "NOTES<<QM_NOTES_END"; cat notes.txt; echo "QM_NOTES_END"; } >> "$GITHUB_ENV"
+      - name: To Nexus Mods
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2   # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          mod_id: 393
+          file_id: 8743002
+          filename: ${{ env.FILE }}
+          version: ${{ env.VERSION }}
+          display_name: Quartermaster ${{ env.VERSION }}
+          description: "Extract into Defilade's mods folder: mods/quartermaster/mod.json. Needs DefiladeSE 1.1.3 or later."
+          category: main
+          archive_existing_version: true
+          primary_mod_manager_download: true
+          update_mod_version: true
+          changelog: ${{ env.NOTES }}
