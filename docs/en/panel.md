@@ -19,7 +19,7 @@ Each feature has a card:
 | BLOCKED | Something is in the way. The card says what: usually an older mod that does the same job. |
 | ERROR, INVALID | It could not start. The card shows the reason. |
 
-The **Units** card is the base of the new vehicles. Switching it off takes the [Garage](garage.md), the [Patriot](patriot.md), [Close air support](air-support.md), the [AI commander](ai-commander.md) and the [Driver Tests](driver-tests.md) with it. In the same way [Vehicle Convoy](convoy.md) and the Driver Tests need [Copilot](copilot.md).
+The **Units** card is the base of the new vehicles. Switching it off takes the [Garage](garage.md), the [Patriot](air-defence.md), [Close air support](aviation.md), the [AI commander](ai-commander.md) and the [Driver Tests](driving.md) with it. In the same way [Vehicle Convoy](driving.md) and the Driver Tests need [Copilot](driving.md).
 
 ## Changing settings
 
@@ -39,7 +39,7 @@ Keys are settings too. Click the key, then press the new combination. <kbd>Esc</
 
 ## Other pages
 
-- **Mods**: your other mods. See [Mod Manager](mod-manager.md).
+- **Mods**: your other mods. See [Mod Manager](toolbox.md).
 - **Host settings**: the panel's key, how solid its background is, the Mod Dock button.
 - **Diagnostics**: for finding out what went wrong. You do not need it to play.
 

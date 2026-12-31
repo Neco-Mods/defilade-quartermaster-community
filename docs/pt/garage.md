@@ -1,6 +1,6 @@
 # Garagem
 
-Monte as suas versões dos nossos veículos, guarde-as para todas as batalhas e compre-as. A garagem tem 54 veículos, 24 americanos e 30 russos: do M113 ao **Abrams**, com artilharia, defesa aérea e apoio, e os helicópteros **Apache**, **Black Hawk**, **Chinook** e **Little Bird** para a BLUFOR, e os veículos da **Rússia** para a REDFOR. Com os cinco tipos de caminhão da bateria [Patriot](patriot.md) e os quatro jatos do [apoio aéreo](air-support.md), o mod tem 63 veículos, 31 americanos e 32 russos.
+Monte as suas versões dos nossos veículos, guarde-as para todas as batalhas e compre-as. A garagem tem 54 veículos, 24 americanos e 30 russos: do M113 ao **Abrams**, com artilharia, defesa aérea e apoio, e os helicópteros **Apache**, **Black Hawk**, **Chinook** e **Little Bird** para a BLUFOR, e os veículos da **Rússia** para a REDFOR. Com os cinco tipos de caminhão da bateria [Patriot](air-defence.md) e os quatro jatos do [apoio aéreo](aviation.md), o mod tem 63 veículos, 31 americanos e 32 russos.
 
 ## Como abrir
 
@@ -112,7 +112,7 @@ Um veículo armado precisa de pelo menos uma arma (o Humvee e o M113 também pod
 
 ### O NASAMS e o radar
 
-As duas variantes funcionam como o [Patriot](patriot.md): os veículos andam em fila pela estrada. Selecione-a e aperte **SET UP**, depois pressione no chão e arraste na direção da frente; cada um vai para o seu lugar e se monta. Use **PACK UP** antes de mandá-la para outro lugar. O lançador só dispara com o radar que veio com ele presente e montado. O card é como o do Patriot: **HOLD FIRE** impede os lançadores de atirar e, em **NASAMS ENGAGES**, você escolhe em que eles atiram: helicópteros, jatos, drones. Nele você também repõe um veículo perdido e compra um **AMMO TRUCK**, que anda junto e recarrega os lançadores. O card também vende um **segundo lançador** (para o NASAMS LAUNCHER), um **AMMO TRUCK**, um **ENGINEER MRAP** e um **GUARD MRAP** com os esquadrões dentro.
+As duas variantes funcionam como o [Patriot](air-defence.md): os veículos andam em fila pela estrada. Selecione-a e aperte **SET UP**, depois pressione no chão e arraste na direção da frente; cada um vai para o seu lugar e se monta. Use **PACK UP** antes de mandá-la para outro lugar. O lançador só dispara com o radar que veio com ele presente e montado. O card é como o do Patriot: **HOLD FIRE** impede os lançadores de atirar e, em **NASAMS ENGAGES**, você escolhe em que eles atiram: helicópteros, jatos, drones. Nele você também repõe um veículo perdido e compra um **AMMO TRUCK**, que anda junto e recarrega os lançadores. O card também vende um **segundo lançador** (para o NASAMS LAUNCHER), um **AMMO TRUCK**, um **ENGINEER MRAP** e um **GUARD MRAP** com os esquadrões dentro.
 
 ## Os pesados: Abrams, Booker, Stryker MGS, Breacher
 
@@ -134,6 +134,8 @@ O **Breacher não tem arma**. Não mande atacar: ele iria até o inimigo sem dis
 | Configuração | Padrão | Limites | O que faz |
 |---|---|---|---|
 | **Painted war marks** | ligado |  | As letras, os sinais e os números que as tripulações pintam nos veículos russos, como se vê na Ucrânia. Desligado: os veículos não mostram nenhum. As estrelas que fazem parte da pintura das aeronaves ficam. |
+| **Supply pallet price** | 400 | 0 a 3000 | Quanto custa SUPPLIES num helicóptero de transporte pesado: um pallet de munição que ele busca no gancho ao lado do heliponto e deixa onde você clicar. |
+| **Crates on a pallet** | 4 | 1 a 8 | Em quantas caixas de munição do jogo um pallet de suprimento se transforma ao ser deixado. Os soldados perto de uma caixa pegam carregadores e granadas dela. |
 <!-- /settings -->
 
 ## Aeronaves: Apache, Black Hawk, Chinook e Little Bird
@@ -150,10 +152,15 @@ Ele também **leva veículos**. Os botões ficam no cartão dele:
 
 - **LOAD VEHICLE** (no chão): clique num veículo leve, como um jipe, uma picape armada ou o Avenger. Ele sobe a rampa sozinho. Cabem dois dos mais leves, e cada um ocupa lugares dos soldados. Também dá para selecionar o veículo e clicar com o botão direito no Chinook.
 - **UNLOAD VEHICLES** (no chão): eles saem.
-- **HOOK VEHICLE** (no ar): clique num veículo leve, num **MRAP** ou numa **artilharia rebocada** (recolhida). O Chinook voa até ele e o ergue por uma corda.
-- **DROP LOAD** (no ar): clique no chão onde ele deve ficar. Se você mandar pousar com carga no gancho, ele a deixa ao lado do lugar antes.
+- **HOOK VEHICLE** (no ar): clique num veículo leve, num **MRAP** ou numa **artilharia rebocada** (recolhida, e fora de trincheira), depois clique no chão onde ele deve ficar. Se quiser escolher isso depois, clique com o botão direito. O Chinook voa até ele, desce quatro cabos e o ergue.
+- No gancho a carga **balança** atrás do helicóptero e volta a ficar parada embaixo dele, e o peso deixa o Chinook **mais lento**: um jipe um pouco, um MRAP mais que tudo. Ele volta à velocidade normal quando a carga desce.
+- **DROP LOAD** (no ar): clique no chão onde ela deve ficar. O Chinook para sobre o lugar, espera a carga parar de balançar e a desce até ela ficar de pé.Se você mandar pousar com carga no gancho, ele a deixa ao lado do lugar antes.
+- **SUPPLIES**: um pallet de munição aparece ao lado do heliponto do Chinook, e ele o busca no gancho; clique onde ele deve ficar. Ao ser deixado, vira quatro caixas de munição do jogo, de onde os soldados por perto pegam carregadores e granadas. Custa suprimento (ajustável nas configurações, junto com quantas caixas). Se cair forte demais, se perde.
+- No chão, LOAD VEHICLE em algo que não cabe dentro (ou com o porão cheio) faz o Chinook decolar e levantá-lo no gancho.
+- **CUT LOAD**: o gancho solta na hora. A carga cai com a velocidade que tem; de um ou dois metros quase não sofre, da altura em que fica pendurada ela se perde.
+- Uma linha no card diz o que o Chinook está fazendo: GOING FOR THE LOAD, HOOKING UP, CARRYING, SETTING IT DOWN.
 
-Se o Chinook for derrubado, a carga se perde junto.
+Se o Chinook for derrubado, o que está dentro se perde junto, e o que está pendurado cai.
 
 ### AH-6 e MH-6 Little Bird
 O **AH-6** ataca: miniguns M134 fixas para a frente ou foguetes por dentro, foguetes ou 2 Hellfires por fora, cada lado escolhido sozinho. O **MH-6** leva 4 soldados, dois em cada banco de fora, e não tem armas. Os dois são menores e bem mais frágeis que os outros.

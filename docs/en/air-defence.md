@@ -1,10 +1,14 @@
-# Patriot
+# Air defence
+
+Batteries that shoot down what flies. The Patriot is described here; the NASAMS and the S-400 are bought and built in the [garage](garage.md).
+
+## Patriot
 
 An anti-air battery of six trucks for BLUFOR, bought and ordered as one. It guards the ground around it against rockets, bombs, missiles and aircraft.
 
 ![A launcher set up, with its canisters raised](../img/patriot-ready.png)
 
-## The six trucks
+### The six trucks
 
 | Truck | Job |
 |---|---|
@@ -16,7 +20,7 @@ An anti-air battery of six trucks for BLUFOR, bought and ordered as one. It guar
 
 > **In the making.** The launchers need the ammunition truck, the radar and the control station. Losing the antennas changes nothing yet.
 
-## Get one
+### Get one
 
 1. Have a supplied factory.
 2. Open the vehicles tab of the purchase bar and press **Patriot**. It costs 4000 supply.
@@ -28,7 +32,7 @@ In the sandbox there is also a **PATRIOT** button above the order bar: press it 
 
 ![The Patriot in the purchase bar](../img/patriot-buy.png)
 
-## Use it
+### Use it
 
 - **One click takes all six.** <kbd>Alt</kbd>+click takes one alone.
 - **The PATRIOT BATTERY card** shows while all of it is selected: its state, what it brought down, launchers ready, missiles, reserve and what each truck is doing. The buttons **SET UP / PACK UP**, **FACE** and **HOLD FIRE** are on it. Click a row to select that truck alone.
@@ -43,7 +47,7 @@ In the sandbox there is also a **PATRIOT** button above the order bar: press it 
 - **A launcher fires by itself** when its card says **READY** and it has a crew, and only once its battery's radar and control station are set up too: until then it says **WAITS FOR RADAR** or **WAITS FOR CONTROL**, and without them **NO RADAR** or **NO CONTROL**. The missile hunts its target and comes round again if it flies past.
 - **HOLD FIRE**: press it on the card. It counts for all batteries. Click again to fire at will.
 
-## What it shoots at
+### What it shoots at
 
 In this order:
 
@@ -53,13 +57,13 @@ In this order:
 
 Each launcher has four missiles and turns its canisters towards the target before it fires. When they are gone, or after 15 quiet seconds, it replaces them one by one from the eight on the ammunition truck, which must stand set up within 110 metres. Once empty, or with fewer than four and all quiet, that truck fetches more from the nearest base by itself and comes back to its place with eight. In the sandbox, without any base, the eight are back after 45 seconds.
 
-## Where to put it
+### Where to put it
 
 - Behind your front, so that the circle it guards covers what matters.
 - On open ground, about 75 by 50 metres. Where there is no room, trucks take the nearest free place.
 - They are trucks. Keep enemy infantry and tanks away from them.
 
-## Settings
+### Settings
 
 <!-- settings:patriot -->
 | Setting | Default | Range | What it does |
@@ -81,15 +85,15 @@ Each launcher has four missiles and turns its canisters towards the target befor
 | **Flight time of a missile (s)** | 14 | 5 to 40 | It hunts its target this long, coming round again when it flies past. |
 <!-- /settings -->
 
-## Good to know
+### Good to know
 
 - Setting up, the trucks go in one at a time where their ways cross. It can take some two minutes.
 - Its ways are chosen for long trucks: roads first, clear of walls, across country only where no road leads.
 - The yellow ring of a selected launcher is smaller than the truck.
 - To the game the launchers are anti-air vehicles, and the enemy treats them as such.
 - An enemy BLUFOR commander can buy it too, with [AI commander](ai-commander.md) on.
-- With [Vehicle Convoy](convoy.md) switched off, the trucks drive one by one and do not take places.
+- With [Vehicle Convoy](driving.md) switched off, the trucks drive one by one and do not take places.
 
-## Credits
+### Credits
 
 Launcher model: ["MIM-104 Patriot Air Defense System"](https://sketchfab.com/3d-models/mim-104-patriot-air-defense-system-95e1e402426f4ddcb543af7a0455cf05) by MirzaArrafiERV_45, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on its page. Changed for the game: cut into moving parts, repainted, put behind another truck, animated.

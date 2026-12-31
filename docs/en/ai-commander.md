@@ -19,7 +19,7 @@ They know only what their side has seen, and pay the same prices as you.
 
 ## Which side gets what
 
-A BLUFOR commander, against you or beside you, buys the American vehicles; a REDFOR one buys the Russian ones. **None ever has a vehicle of the other side.** Either can also have an airfield and the aircraft of its side, when **The enemy has aircraft too** is on: see [Air support](air-support.md).
+A BLUFOR commander, against you or beside you, buys the American vehicles; a REDFOR one buys the Russian ones. **None ever has a vehicle of the other side.** Either can also have an airfield and the aircraft of its side, when **The enemy has aircraft too** is on: see [Air support](aviation.md).
 
 An allied commander must have supply of its own. It never spends yours and never moves your units.
 

@@ -1,10 +1,14 @@
-# Close air support
+# Aviation
+
+Aircraft: close air support from an airfield of your own, and transport helicopters that land on open ground. Each part has its own switch in the panel.
+
+## Close air support
 
 An aircraft of your own that stays with you: an A-10C or an F-16C for BLUFOR, a Su-25SM3 or a Su-35 for REDFOR. It circles where you send it, attacks by itself, what threatens most first, or on your order, comes to your troops when they call it, and comes home to your airfield to be mended and rearmed.
 
 > **New.** Written in December 2026 and still being tried in matches.
 
-## First the airfield
+### First the airfield
 
 ![Placing the airfield: green where it fits, the arrow is the take-off](../img/air-place.png)
 
@@ -15,9 +19,9 @@ An aircraft of your own that stays with you: an A-10C or an F-16C for BLUFOR, a 
 
 You can have one. <kbd>Esc</kbd> or a right click gives up placing it.
 
-It is a rough field strip: worn slabs, a runway of 154 m, two bays at one end that open straight onto it, each with a blast wall of HESCO round it, and beside them a small yard with fuel, ammunition, tents, drums and crates. Its ground follows the map's: snow, desert or grass. Walls, stores and tents stop men, vehicles and bullets. Aircraft taxi on the runway itself, so one at a time uses it.
+It is a rough field strip: worn slabs, a runway of 154 m, four bays near one end, two on each side, that open straight onto it, each with a blast wall of HESCO round it, and beside them a small yard with fuel, ammunition, tents, drums and crates. Its ground follows the map's: snow, desert or grass. Walls, stores and tents stop men, vehicles and bullets. An aircraft rolls out of its bay straight onto the runway and takes off from there; it lands from the other end and stops beside its bay, so none taxies along the runway. One at a time uses it.
 
-### When it is hit
+#### When it is hit
 
 - **Everything in the yard has its own life.** Shells, rockets, bombs and tank fire wreck it piece by piece, and break gaps in the walls.
 - **Fuel and ammunition blow up** and hurt whoever is near, also an aircraft that passes beside them. The bays are far from them. Without one of them, mending and rearming takes twice as long; without both, three times.
@@ -26,7 +30,7 @@ It is a rough field strip: worn slabs, a runway of 154 m, two bays at one end th
 
 Guard it: blasts on its slabs and everything lost take its points. An enemy who only stands on it does nothing to it. With all mended, its points come back within a minute. At zero it is lost, and only wrecks stay. **Aircraft standing there are destroyed with it.** Those in the air or already rolling for take-off get away, leave the map and wait until you have a new airfield. If you give it up yourself, nothing is destroyed. Click its mark for its card; **GIVE IT UP** takes it away for half its price. An airfield and its aircraft belong to one match: a new match, a restart or other armies start without them, and nothing is paid back.
 
-## Then the aircraft
+### Then the aircraft
 
 ![The aircraft's card: its pilot, weapons and orders](../img/panel-aircraft.png)
 
@@ -34,19 +38,19 @@ Guard it: blasts on its slabs and everything lost take its points. An enemy who 
 2. It appears in a bay of your airfield. Click its tile in the list of units at the top left, or the mark over it. A double click on the tile takes the view to it.
 3. Press **LOADOUT** on its card if you want it to carry something else, then **TAKE OFF**. One at a time uses the runway.
 
-## The pilot
+### The pilot
 
 A real man flies it, a pilot, an officer: the game's card of him says A-10 CREW (F-16 CREW, SU-25 CREW, SU-35 CREW) with the aircraft's picture, as it says AH-64 CREW for an Apache's crewman. He comes out of the tents, walks to his aircraft and climbs in; until then it stays in its bay. Should he go the wrong way he is sent back, and after three times he is counted in. The card shows his rank, name and experience as the game shows them for its own crews: 5 for a vehicle, 1 for a man, and with enough of it he is promoted. The badge beside the aircraft's name is the game's own badge for his rank. The card closes with the game's own cards, at the end of a match for one.
 
 Shot down, he gets out seven times in ten, comes down on a parachute and walks back to the airfield by himself. If he gets there, he flies the next aircraft you buy, with his rank. Anywhere else he does not count, and a new man flies it. You can give him orders on the way, or pick him up.
 
-## Loadout
+### Loadout
 
 ![The LOADOUT window: every station by itself, or a ready-made loadout](../img/air-loadout.png)
 
 **LOADOUT** works while it stands in its bay. On the left are ready-made loadouts and your own; in the middle the aircraft with what you chose under its wings (drag to turn it, wheel to zoom); on the right every station with what hangs there, its weight and what it costs to load. Click a station for the list of what fits there and nothing else, and a ring marks the station on the aircraft; what cannot go with the rest is dim and says why. The sign shows what each thing does (a tank: against vehicles; a target: guided; dots: bomblets; an aircraft: against aircraft), and its tooltip says it in full, with its figures: the harm it does and to how far (HARM), how far a missile reaches (REACH), how men fare round a bomb (MEN) and how it is aimed (AIM). Below the aircraft are the weight and what is still free: too heavy, or two things that do not go together, and it cannot be loaded. **SAVE** keeps yours between matches under the name you write above the aircraft; **DUPLICATE** makes another one to change. **LOAD IT** takes as long as rearming and is paid like a reload. The next aircraft you buy comes with the one you chose last, loaded with the price.
 
-## Reloading
+### Reloading
 
 Every round, rocket, missile, bomb and lot of flares costs supply when it is put back: a Maverick 180, a GBU-38 95, a Hydra rocket 15, a cannon round 0.25 (the card tells each one's price when you point at it). Mending is free. Without enough supply it waits in its bay, NEEDS SUPPLY TO RELOAD on its card, or takes off with what is loaded if you press **TAKE OFF**. Choosing another loadout, you pay only for what is not aboard yet.
 
@@ -71,7 +75,7 @@ Point at an arm on the card, or at its row, and it says what it does and what on
 | CBU-87, RBK-500 / CBU-97 | cluster bombs: men and light vehicles / vehicles |
 | AIM-9M, R-73 | helicopters and aircraft |
 
-## Orders
+### Orders
 
 ![On patrol: it attacks what it finds inside the blue ring](../img/air-patrol.png)
 
@@ -95,23 +99,23 @@ By itself it attacks first what threatens it (anti-air vehicles, men with should
 
 Unguided rockets, bombs and cannon fall wider from high up: flying low, or in the dive, they are most precise. The A-10 and the Su-25 are steadier at it than the F-16 and the Su-35.
 
-## Under fire
+### Under fire
 
 It remembers the enemy's anti-air: the vehicles and MANPADS men your side sees, and every place that fired at it, for two minutes. High up most of them do not reach it. Low, it flies round them. Guarding, it attacks nothing they cover, unless a Maverick reaches it from outside. Send it at something in there and it goes, weaving and throwing flares on the way, but it keeps three flares back for a missile.
 
-When a missile comes, it turns across it and goes low at once. Close to the hit it throws flares, once more if the missile still comes on, and turns hard at the last second. Each of these is a chance that the missile loses it (settings). Against an anti-air vehicle or a [Patriot](patriot.md) it can still be lost: find their anti-air first.
+When a missile comes, it turns across it and goes low at once. Close to the hit it throws flares, once more if the missile still comes on, and turns hard at the last second. Each of these is a chance that the missile loses it (settings). Against an anti-air vehicle or a [Patriot](air-defence.md) it can still be lost: find their anti-air first.
 
-## The enemy
+### The enemy
 
 With **The enemy has aircraft too** the other side builds an airfield from its own supply, buys aircraft and sends them at you; they drop no bombs. You can bomb and shell that airfield and crater its runway; they mend it as you do. Only standing on it does nothing. The setting is off for now.
 
-## Settings
+### Settings
 
 <!-- settings:air_support -->
 | Setting | Default | Range | What it does |
 |---|---|---|---|
 | **Price of aircraft (%)** | 100 | 0 to 300 | Of each one's own: A-10C 4000, F-16C 6000, Su-25SM3 2500, Su-35 6000 supply. Paid when you order it; it comes back if the aircraft cannot be delivered. |
-| **Most aircraft you can have** | 2 | 1 to 2 | In the field and on order together. An airfield has two bays. |
+| **Most aircraft you can have** | 2 | 1 to 4 | In the field and on order together. An airfield has four bays. |
 | **Time until an aircraft is there (s)** | 20 | 0 to 300 | From the order until it stands in its bay. |
 | **Aircraft need an airfield** | on |  | On: an aircraft can only be bought with a working airfield of your own, and lives there. Off: without one it comes from the edge of the map, leaves over it to rearm and comes back. The enemy follows the same rule. |
 | **Price of an airfield (supply)** | 1200 | 0 to 10000 | Paid when you put it down. |
@@ -149,6 +153,7 @@ With **The enemy has aircraft too** the other side builds an airfield from its o
 | **Cannon against vehicles: damage (points)** | 7 | 0.5 to 50 | For every hit. Tanks have 360 to 600 points: a full burst brings about 450. |
 | **Cannon against men: damage of a burst shell (points)** | 45 | 0 to 200 | Within 4.5 m, less with the distance, your own men too. A man has 100. One round in three is counted. 0: the game's round alone. |
 | **Strength of missiles and bombs (%)** | 100 | 10 to 300 | Of the 500 lb bombs, cluster bombs, guided rockets, Mavericks. The 2000 lb JDAM is the game's own. |
+| **Weapon impact (%)** | 150 | 100 to 250 | Bombs, cluster bombs and the cannon hit harder and further than their real figures, and their blasts look bigger. 100 is the real figures. Your own men near the target are hurt as far too. |
 | **The enemy has aircraft too** | off |  | The computer's side builds an airfield from its own supply, buys aircraft and flies them. |
 | **Most aircraft of the enemy** | 2 | 1 to 4 | Standing in their airfield and in the air together. |
 | **Size of the marks (%)** | 100 | 50 to 200 | The plates over aircraft and airfields. |
@@ -163,7 +168,7 @@ With **The enemy has aircraft too** the other side builds an airfield from its o
 | **Part: fighting other aircraft** | on |  | Off: helicopters and jets are left alone. |
 <!-- /settings -->
 
-## Good to know
+### Good to know
 
 - Without an airfield: switch off **Aircraft need an airfield**. They come from the edge of the map then, and leave over it to rearm. The same counts for the enemy.
 - While one of yours is in the air the game may refuse its own A-10 or Su-35 strike.
@@ -174,10 +179,73 @@ With **The enemy has aircraft too** the other side builds an airfield from its o
 - In single player only.
 - Do not use another mod with aircraft and airfields at the same time: you would have two of everything.
 
-### Loadouts
+#### Loadouts
 
 <!-- settings:loadout -->
 | Setting | Default | Range | What it does |
 |---|---|---|---|
 | **Most loadouts of your own for each type** | 12 | 1 to 40 | They are kept between matches. |
 <!-- /settings -->
+
+## Ground Landing
+
+Transport helicopters, such as the UH-60, land on open ground to let soldiers out and in, and rope them down onto a roof.
+
+![The helicopter's card with LAND ON GROUND and LAND + EXIT](../img/landing-card.png)
+
+### Land
+
+1. Select the helicopter.
+2. Press **LAND ON GROUND** on its card. Press **LAND + EXIT** to let the soldiers out as well; the number is how many are aboard.
+3. Click the ground.
+
+A circle as big as the rotor follows the mouse. Green means it fits. Red means it does not, and says why: no room, the ground is not level, water, or a vehicle in the way. The nearest place that fits is then shown by a green circle, and the helicopter uses that one.
+
+Right click or <kbd>Esc</kbd> cancels.
+
+![The landing circle: green where it fits, red where it does not](../img/landing-circle.png)
+
+### Get soldiers aboard
+
+**The helicopter is on the ground.** Select the soldiers and right click any part of its body: the boarding pointer shows from nose to tail. It stays where it is, and they come to it, however far. If there is not room for all of them, a notice says how many stay behind.
+
+**The helicopter is somewhere else.** Select the soldiers and press **HELI PICKUP** on their card. The nearest transport helicopter with room lands beside them and they climb in.
+
+**Getting in and out.** On the ground each soldier goes to the nearest door, walks in and sits near it; leaving, he steps out through the door or, on the Chinook, down the ramp. They go one behind the other and wait until the ramp is down. Leaving, they stay low until they are clear of the doors, move off to the sides and form a ring round the helicopter, each looking outwards. An order of yours counts at once.
+
+### Drop soldiers on a roof
+
+1. With the helicopter in the air and soldiers aboard, press the game's **DISMOUNT** on its card.
+2. Point at the ground or at a building. Over a building, the circle goes up to the roof and says ROOF.
+3. Click. The men go down the rope there.
+
+The **Chinook** has no ropes: DISMOUNT in the air asks where to land, and the men walk out there.
+
+On the ground, DISMOUNT works as always: they walk out.
+
+![The rope circle on the roof of a building](../img/landing-roof.png)
+
+### How long it waits
+
+On open ground the helicopter stays until you order it. After 30 seconds with nothing to do it flies back to its helipad. Men getting in, getting out or on their way start the count again.
+
+### Settings
+
+<!-- settings:heli_landing -->
+| Setting | Default | Range | What it does |
+|---|---|---|---|
+| **After unloading** | stay | stay, take off, go back | stay on the ground, take off and hover there, or fly back to where the order was given. |
+| **After picking up** | stay | stay, take off, go back | The same choice, after collecting soldiers. |
+| **Back to the helipad after (s)** | 30 | 0 to 600 | On open ground without anything to do this long, it flies back to its helipad. 0 = never. |
+| **Land this far from the soldiers (m)** | 18 | 12 to 60 | Where it sets down when it comes to collect men, measured from the middle of the group. |
+| **Look for flat ground within (m)** | 25 | 0 to 80 | If the chosen place is too tight, the nearest one that fits is used. |
+| **Give up on boarders after (s)** | 45 | 10 to 180 | Counted from the last time any of them came closer: it waits as long as they are coming. |
+| **Land** | none | any key | Same as the LAND ON GROUND button. |
+| **Land and unload** | none | any key | Same as the LAND + EXIT button. |
+<!-- /settings -->
+
+### Good to know
+
+- It flies home after the wait even with soldiers aboard. Set the time to 0 if you want it to stay for good.
+- While it is on such a trip, a [convoy](driving.md) it supports leaves it alone. Afterwards the convoy may call it back.
+- If the game has a key for DISMOUNT, the key drops the men at once, without asking where.

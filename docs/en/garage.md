@@ -1,6 +1,6 @@
 # Garage
 
-Build your own versions of our vehicles, keep them for every battle, and buy them. The garage has 54 vehicles, 24 American and 30 Russian: from the M113 to the **Abrams**, with artillery, air defence and support, and the **Apache**, **Black Hawk**, **Chinook** and **Little Bird** helicopters for BLUFOR, and the vehicles of **Russia** for REDFOR. With the five kinds of truck of the [Patriot](patriot.md) battery and the four jets of [close air support](air-support.md), the mod has 63 vehicles, 31 American and 32 Russian.
+Build your own versions of our vehicles, keep them for every battle, and buy them. The garage has 54 vehicles, 24 American and 30 Russian: from the M113 to the **Abrams**, with artillery, air defence and support, and the **Apache**, **Black Hawk**, **Chinook** and **Little Bird** helicopters for BLUFOR, and the vehicles of **Russia** for REDFOR. With the five kinds of truck of the [Patriot](air-defence.md) battery and the four jets of [close air support](aviation.md), the mod has 63 vehicles, 31 American and 32 Russian.
 
 ## Open it
 
@@ -112,7 +112,7 @@ An armed vehicle needs at least one gun (the Humvee and the M113 may also go wit
 
 ### The NASAMS and its radar
 
-Both variants work as the [Patriot](patriot.md): the vehicles travel in file by road. Select it and press **SET UP**, then press on the ground and drag towards the front; each drives to its place and sets up. **PACK UP** before you send it elsewhere. A launcher fires only while the radar it came with is there and set up. Its card is that of the Patriot: **HOLD FIRE** keeps its launchers from firing, and under **NASAMS ENGAGES** you choose what they fire at: helicopters, jets, drones. There you can also replace a lost vehicle and buy an **AMMO TRUCK** that travels with it and reloads the launchers. The card also sells a **second launcher** (for the NASAMS LAUNCHER), an **AMMO TRUCK**, an **ENGINEER MRAP** and a **GUARD MRAP** with their squads aboard.
+Both variants work as the [Patriot](air-defence.md): the vehicles travel in file by road. Select it and press **SET UP**, then press on the ground and drag towards the front; each drives to its place and sets up. **PACK UP** before you send it elsewhere. A launcher fires only while the radar it came with is there and set up. Its card is that of the Patriot: **HOLD FIRE** keeps its launchers from firing, and under **NASAMS ENGAGES** you choose what they fire at: helicopters, jets, drones. There you can also replace a lost vehicle and buy an **AMMO TRUCK** that travels with it and reloads the launchers. The card also sells a **second launcher** (for the NASAMS LAUNCHER), an **AMMO TRUCK**, an **ENGINEER MRAP** and a **GUARD MRAP** with their squads aboard.
 
 ## The heavy ones: Abrams, Booker, Stryker MGS, Breacher
 
@@ -134,6 +134,8 @@ The **Breacher has no gun**. Do not order it to attack: it would drive up to the
 | Setting | Default | Range | What it does |
 |---|---|---|---|
 | **Painted war marks** | on |  | The letters, signs and numbers crews paint on Russian vehicles, as seen in Ukraine. Off: the vehicles show none of them. The stars that belong to the paint of an aircraft stay. |
+| **Supply pallet price** | 400 | 0 to 3000 | What SUPPLIES on a heavy transport helicopter costs: a pallet of ammunition it fetches from its helipad on the hook and sets down where you click. |
+| **Crates on a pallet** | 4 | 1 to 8 | How many of the game's ammunition crates a supply pallet becomes when it is set down. Soldiers near a crate take magazines and grenades from it. |
 <!-- /settings -->
 
 ## Aircraft: Apache, Black Hawk, Chinook and Little Bird
@@ -150,10 +152,15 @@ It also **carries vehicles**. The buttons are on its card:
 
 - **LOAD VEHICLE** (on the ground): click a light vehicle, such as a jeep, an armed technical or the Avenger. It drives up the ramp by itself. Two of the lightest fit, and each one takes seats from the soldiers. You can also select the vehicle and right-click the Chinook.
 - **UNLOAD VEHICLES** (on the ground): they drive out.
-- **HOOK VEHICLE** (in the air): click a light vehicle, an **MRAP** or **towed artillery** (packed). The Chinook flies over it and lifts it on a rope.
-- **DROP LOAD** (in the air): click the ground where it should be set down. If you order a landing with a load on the hook, it sets the load down beside the place first.
+- **HOOK VEHICLE** (in the air): click a light vehicle, an **MRAP** or **towed artillery** (packed, and not in a pit), then click the ground where it should go. Right-click instead if you want to choose that later. The Chinook flies over it, lets four ropes down and lifts it.
+- On the hook the load **swings** behind the helicopter and comes to rest under it again, and the weight makes the Chinook **slower**: a jeep a little, an MRAP the most. It gets its full speed back when the load is down.
+- **DROP LOAD** (in the air): click the ground where it should be set down. The Chinook stops over the place, waits for the load to hang still and lowers it until it stands. If you order a landing with a load on the hook, it sets the load down beside the place first.
+- **SUPPLIES**: a pallet of ammunition is put out by the Chinook's helipad, and it fetches it on the hook; click where it should go. Set down, it becomes four of the game's ammunition crates, from which soldiers nearby take magazines and grenades. It costs supply (set in the settings, with how many crates). If it falls too hard, it is lost.
+- On the ground, LOAD VEHICLE on something that does not fit inside (or with the hold full) makes the Chinook take off and lift it on the hook.
+- **CUT LOAD**: the hook lets go at once. The load falls with the speed it has; from a metre or two it is hardly hurt, from the height it hangs at it is lost.
+- A line on the card says what the Chinook is doing: GOING FOR THE LOAD, HOOKING UP, CARRYING, SETTING IT DOWN.
 
-If the Chinook is shot down, what it carries is lost with it.
+If the Chinook is shot down, what is inside is lost with it, and what hangs falls.
 
 ### AH-6 and MH-6 Little Bird
 The **AH-6** attacks: M134 miniguns that look ahead or rockets inside, rockets or 2 Hellfires outside, each side by itself. The **MH-6** carries 4 soldiers, two on each bench outside, and has no weapons. Both are smaller and much weaker than the others.

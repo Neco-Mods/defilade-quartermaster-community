@@ -1,10 +1,57 @@
-# Performance
+# Ferramentas
+
+Ferramentas em volta da batalha: imagens limpas, quadros mais curtos, os mods do DefiladeSE num relance, e uma proteção contra um tiro do jogo que atinge o mapa inteiro. Cada parte tem o seu próprio interruptor no painel.
+
+## Photo Mode
+
+Uma tecla esconde tudo da tela, menos a batalha, para fotos e vídeos limpos.
+
+![Uma batalha com a interface do jogo](../img/photo-with.png)
+
+![O mesmo momento com Ctrl+H: só a batalha](../img/photo-clean.png)
+
+### Como usar
+
+1. Na partida, prepare o que quer mostrar: selecione as unidades e dê as ordens.
+2. Aperte <kbd>Ctrl+H</kbd> (no Mac também é Control, e não Command), ou **PHOTO** no Mod Dock.
+3. Tire a foto ou grave. A batalha continua, a câmera anda e as unidades ainda recebem ordens.
+4. Aperte <kbd>Ctrl+H</kbd> de novo para trazer tudo de volta.
+
+### Escolha o que some
+
+No começo some tudo, menos o ponteiro do mouse. Aperte <kbd>F8</kbd>, abra **Photo Mode** na página Features e desligue o que você quer manter na tela: os painéis do jogo, o sandbox, as marcas em cima das unidades, as marcas no chão, o Quartermaster, os outros mods.
+
+Para mostrar um painel do Quartermaster num vídeo, desligue **Hide Quartermaster**. Os botões dele dentro dos cards do jogo, e os cards dos aviões, só aparecem com **Hide the game's panels** desligado também.
+
+As cores, o desfoque, a fumaça e a névoa de guerra ficam: fazem parte da imagem.
+
+### Configurações
+
+<!-- settings:photo_mode -->
+| Configuração | Padrão | Limites | O que faz |
+|---|---|---|---|
+| **Hide the game's panels** | ligado |  | Cards, barra de ordens, mapa, avisos e menus da batalha. |
+| **Hide the sandbox** | ligado |  | Os botões, listas e textos do sandbox, e os botões do Quartermaster que só existem no sandbox. |
+| **Hide the marks over units** | ligado |  | Símbolos, vida, nomes, e as palavras e miras junto do ponteiro. |
+| **Hide the marks on the ground** | ligado |  | Os anéis embaixo dos homens selecionados, as linhas das ordens, o contorno do que vai ser construído e os números dos comboios. |
+| **Hide Quartermaster** | ligado |  | Os botões, painéis e janelas deste mod. Desligado: eles ficam, para aparecer num vídeo. Os que estão dentro dos cards do jogo precisam também dos painéis do jogo. |
+| **Hide other mods** | ligado |  | O que os outros mods desenham na tela, e o Mod Dock. |
+| **Hide the mouse pointer** | desligado |  | Ele continua funcionando, só não aparece. |
+| **Hide / show the interface** | `Ctrl+H` | qualquer tecla | Esconde ou mostra a interface. |
+<!-- /settings -->
+
+### Bom saber
+
+- <kbd>Esc</kbd> ainda abre o menu do jogo, e com ele aberto você vê tudo.
+- Quando a partida acaba, a interface volta sozinha.
+
+## Performance
 
 Mede o tempo dos quadros da sua própria batalha e oferece algumas formas de encurtá-los. Cada uma fica desligada até você ligar, e diz o que você perde na tela. Uma já vem ligada: uma batalha pausada e deixada de lado desenha poucos quadros.
 
 ![A página Performance: as medidas, o último trecho medido e COMPARE MY CHOICE](../img/perf-page.png)
 
-## Deixe ele manter a taxa de quadros
+### Deixe ele manter a taxa de quadros
 
 Ligue **Keep the frame rate by itself** e escolha o nível em **How far it may go**. Quando a batalha pesa, as coisas vão sendo reduzidas aos poucos, no lado que pesa mais (**proportional**: nos dois, alternando), e voltam quando sobra folga.
 
@@ -18,7 +65,7 @@ Ligue **Keep the frame rate by itself** e escolha o nível em **How far it may g
 
 A meta é 30 fps. Nas batalhas mais pesadas, tudo isso junto pode não bastar: aí o que ajuda é ter menos unidades. O painel mostra o que está reduzido no momento. Deixe as opções abaixo no padrão, senão elas ficam reduzidas o tempo todo.
 
-## Descubra o que ajuda você
+### Descubra o que ajuda você
 
 1. Comece uma batalha pesada e deixe rodar.
 2. Abra o painel, vá em **Features**, depois **Performance**, e aperte **TRY EACH**.
@@ -38,7 +85,7 @@ Durante o teste, cada medida liga e desliga a cada poucos segundos. As sombras e
 
 Uma pausa, ou sair da janela do jogo, repete os poucos segundos interrompidos. O fim da partida encerra a comparação.
 
-## Configurações
+### Configurações
 
 <!-- settings:performance -->
 | Configuração | Padrão | Limites | O que faz |
@@ -66,9 +113,64 @@ Uma pausa, ou sair da janela do jogo, repete os poucos segundos interrompidos. O
 | **Frames a second then** | 5 | 1 a 20 | Menos quadros perdem menos memória. O primeiro toque é atendido dentro de um deles. |
 <!-- /settings -->
 
-## Bom saber
+### Bom saber
 
 - **Uma batalha pausada e deixada de lado desenha poucos quadros.** O jogo perde um pouco de memória a cada quadro que desenha, seja o que for: cerca de 1,3 GB por hora, e uma noite em pausa tática encheu a memória do computador. Com a batalha pausada e sem você tocar no mouse nem no teclado por 30 s, ele desenha 5 quadros por segundo; o primeiro toque devolve os seus. Enquanto você joga nada muda: essa parte só os desenvolvedores do jogo podem corrigir.
 - Nada aqui muda as regras do jogo. Estas encostam na batalha: **Steps a second in heavy battles** (ela é calculada em passos maiores), **Fires end in time for the clean-up** (os destroços somem antes) e **Never two steps in a frame** (uma batalha pesada passa um pouco em câmera lenta).
 - Tudo volta ao jeito do próprio jogo quando a partida termina ou a feature é desligada.
 - Não use junto com outro mod que mexa nas mesmas coisas. O resultado misturaria os dois.
+
+## Mod Manager
+
+Cuida dos seus outros mods do DefiladeSE, para você não precisar recarregar tudo nem reiniciar o jogo. Aperte <kbd>F8</kbd> e abra **Mods**.
+
+![A página Mods](../img/mods-page.png)
+
+### O que dá para fazer
+
+- **RELOAD** carrega um mod de novo e deixa os outros em paz.
+- **TURN OFF** e **TURN ON** desligam e ligam um mod. A escolha fica guardada.
+- **SCAN FOR NEW MODS** encontra mods que você colocou com o jogo aberto. **LOAD** inicia só esses.
+
+Quando um mod não consegue começar, o cartão dele mostra o erro.
+
+### Mods marcados UNSAFE
+
+Alguns mods estragam a partida quando são recarregados ou desligados no meio dela: as unidades deles somem ou voltam a ser as do jogo. Eles aparecem como **UNSAFE** e, durante uma partida, pedem um segundo clique em até quatro segundos. O lugar mais seguro para recarregá-los é o menu principal.
+
+O próprio Quartermaster está nessa lista porque recarregá-lo desfaz os seus [comboios](driving.md).
+
+### Configurações
+
+<!-- settings:mod_manager -->
+| Configuração | Padrão | Limites | O que faz |
+|---|---|---|---|
+| **Unsafe to reload in a match** | `call_to_defilade_lite`, `call_to_defilade`, `air_defence_pack`, `vehicle_convoy`, `quartermaster` |  | Ids dos mods que estragam a partida quando recarregados ou desligados no meio dela. Eles pedem um segundo clique. |
+| **Confirm every reload** | desligado |  | Pede o segundo clique para todos os mods, em partida ou não. |
+| **List disabled mods** | ligado |  | Mostra também os mods desligados. |
+<!-- /settings -->
+
+Na lista de mods perigosos, escreva os ids separados por vírgula. O id de um mod aparece quando você deixa o mouse sobre o nome dele.
+
+## Steep Shot Guard
+
+Protege a partida de um problema raro: um veículo que mira quase reto para cima ou para baixo dispara um projétil cuja explosão atinge todos os veículos e prédios do mapa de uma vez.
+
+### O que ele faz
+
+- Tira esse alvo do canhão antes do disparo.
+- Remove o projétil, se ele sair mesmo assim.
+
+Não há nada para apertar. Deixe ligado.
+
+### Configurações
+
+<!-- settings:steep_shot_guard -->
+| Configuração | Padrão | Limites | O que faz |
+|---|---|---|---|
+| **Remove vertical shells** | ligado |  | Um projétil que voa reto para cima ou para baixo é removido antes de cair. Desligado, ele segue o voo. |
+<!-- /settings -->
+
+### Bom saber
+
+Ele protege do efeito. O que faz o canhão mirar assim ainda não é conhecido.

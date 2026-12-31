@@ -10,7 +10,7 @@ O que as features fazem juntas, em situações que você vai encontrar.
 4. Dê uma ordem de movimento.
 5. Perto do inimigo, mude para **WEDGE** e use **BOUND** no trecho final: metade sempre cobre a outra metade.
 
-Mais em [Comboio](convoy.md).
+Mais em [Comboio](driving.md).
 
 ## Salvar um tanque parado
 
@@ -37,7 +37,7 @@ Tripulantes aproveitam melhor o veículo, mas qualquer soldado consegue levá-lo
 3. Aperte **DISMOUNT**, aponte para o telhado e clique.
 4. Para trazê-los de volta, mande-os descer e encontre-os no chão com **LAND ON GROUND**.
 
-Mais em [Ground Landing](ground-landing.md).
+Mais em [Ground Landing](aviation.md).
 
 ## Chamar um ataque para o comboio
 

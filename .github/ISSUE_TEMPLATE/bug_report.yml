@@ -11,7 +11,7 @@ body:
     attributes:
       label: Quartermaster version / Versão do Quartermaster
       description: On the title of the panel (F8), or in mod.json. / No título do painel (F8), ou no mod.json.
-      placeholder: "0.2.0"
+      placeholder: "0.3.0"
     validations:
       required: true
   - type: input
@@ -34,23 +34,16 @@ body:
       description: Which one it is about, if you know. / De qual se trata, se você souber.
       options:
         - AI commander
-        - AT Bullets
-        - Blow Bridges
-        - Close air support
-        - Copilot
+        - Air defence
+        - Aviation
         - Crew
-        - Driver tests
+        - Driving
         - Garage
-        - Ground Landing
+        - Infantry
         - Loadouts
-        - Mod Manager
-        - Patriot
-        - Performance
-        - Photo Mode
-        - Steep Shot Guard
         - Supply route
+        - Toolbox
         - Units
-        - Vehicle Convoy
         - Not sure / Não sei
   - type: textarea
     id: what

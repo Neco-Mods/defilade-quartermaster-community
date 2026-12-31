@@ -1,10 +1,14 @@
-# Apoio aéreo
+# Aviação
+
+Aeronaves: apoio aéreo aproximado de um aeródromo seu, e helicópteros de transporte que pousam em terreno aberto. Cada parte tem o seu próprio interruptor no painel.
+
+## Apoio aéreo
 
 Um avião seu que fica com você: um A-10C ou um F-16C para a BLUFOR, um Su-25SM3 ou um Su-35 para a REDFOR. Ele circula onde você mandar, ataca sozinho, primeiro o que mais ameaça, ou sob ordem, vem até as suas tropas quando elas chamam, e volta ao seu aeródromo para ser consertado e rearmado.
 
 > **Novo.** Escrito em dezembro de 2026 e ainda em teste nas partidas.
 
-## Primeiro o aeródromo
+### Primeiro o aeródromo
 
 ![Posicionando o aeródromo: verde onde cabe, a seta é a decolagem](../img/air-place.png)
 
@@ -15,9 +19,9 @@ Um avião seu que fica com você: um A-10C ou um F-16C para a BLUFOR, um Su-25SM
 
 Você pode ter um. <kbd>Esc</kbd> ou o botão direito desiste de colocar.
 
-É uma pista de campanha rústica: placas gastas, uma pista de 154 m, duas vagas numa das pontas, que abrem direto para ela, cada uma com um muro de HESCO em volta, e ao lado delas um pátio pequeno com combustível, munição, tendas, tambores e caixotes. O chão acompanha o mapa: neve, deserto ou grama. Muros, depósitos e tendas barram soldados, veículos e tiros. Os aviões taxiam na própria pista, um de cada vez.
+É uma pista de campanha rústica: placas gastas, uma pista de 154 m, quatro vagas perto de uma das pontas, duas de cada lado, que abrem direto para ela, cada uma com um muro de HESCO em volta, e ao lado delas um pátio pequeno com combustível, munição, tendas, tambores e caixotes. O chão acompanha o mapa: neve, deserto ou grama. Muros, depósitos e tendas barram soldados, veículos e tiros. O avião sai da vaga direto para a pista e decola dali; pousa vindo da outra ponta e para ao lado da vaga, sem taxiar pela pista. Um de cada vez usa a pista.
 
-### Quando ele é atingido
+#### Quando ele é atingido
 
 - **Cada coisa do pátio tem vida própria.** Obuses, foguetes, bombas e tiros de tanque destroem peça por peça e abrem brechas nos muros.
 - **Combustível e munição explodem** e ferem quem está perto, inclusive um avião que esteja passando ao lado. As vagas ficam longe deles. Sem um deles, consertar e rearmar leva o dobro do tempo; sem os dois, o triplo.
@@ -26,7 +30,7 @@ Você pode ter um. <kbd>Esc</kbd> ou o botão direito desiste de colocar.
 
 Proteja-o: explosões nas placas e cada coisa perdida tiram pontos dele. Inimigo que só está em cima dele não faz nada. Com tudo consertado, os pontos voltam em um minuto. Em zero ele é perdido, e só ficam os destroços. **Os aviões parados nele são destruídos junto.** Os que estão no ar ou já correndo para decolar escapam, saem do mapa e esperam até você ter outro aeródromo. Se você mesmo o remove, nada é destruído. Clique na marca para abrir o cartão; **GIVE IT UP** o remove e devolve metade do preço. O aeródromo e os aviões pertencem a uma partida: uma partida nova, um reinício ou outros exércitos começam sem eles, e nada é devolvido.
 
-## Depois o avião
+### Depois o avião
 
 ![O card do avião: piloto, armas e ordens](../img/panel-aircraft.png)
 
@@ -34,19 +38,19 @@ Proteja-o: explosões nas placas e cada coisa perdida tiram pontos dele. Inimigo
 2. Ele aparece numa vaga do seu aeródromo. Clique na peça dele na lista de unidades, no canto superior esquerdo, ou na marca em cima dele. Um clique duplo na peça leva a visão até ele.
 3. Aperte **LOADOUT** no cartão se quiser que ele leve outra coisa, depois **TAKE OFF**. Só um por vez usa a pista.
 
-## O piloto
+### O piloto
 
 Quem pilota é um homem de verdade, um piloto, oficial: o cartão do jogo mostra A-10 CREW (F-16 CREW, SU-25 CREW, SU-35 CREW) em cima do nome dele, com a foto do avião, como mostra AH-64 CREW para um tripulante de Apache. Ele sai das barracas, anda até o avião e embarca; até lá, o avião fica na vaga. Se ele for para o lado errado, é mandado de volta, e depois de três vezes conta como embarcado. O cartão mostra a patente, o nome e a experiência como o jogo mostra as das próprias tripulações: 5 por veículo, 1 por soldado, e com o bastante ele é promovido. O distintivo ao lado do nome do avião é o próprio distintivo do jogo para a patente dele. O cartão fecha junto com os cartões do jogo, por exemplo no fim da partida.
 
 Abatido, ele consegue ejetar sete vezes em dez, desce de paraquedas e volta andando sozinho para o aeródromo. Se chegar, pilota o próximo avião que você comprar, com a patente dele. Em qualquer outro lugar ele não conta, e vem um piloto novo. Você pode dar ordens a ele no caminho, ou ir buscá-lo.
 
-## Loadout
+### Loadout
 
 ![A janela LOADOUT: cada estação por si, ou um armamento pronto](../img/air-loadout.png)
 
 **LOADOUT** funciona enquanto ele está parado na vaga. À esquerda ficam os loadouts prontos e os seus; no meio, o avião com o que você escolheu embaixo das asas (arraste para girar, roda do mouse para o zoom); à direita, cada estação, com o que está nela, o peso e quanto custa carregar. Clique em uma estação para abrir a lista só do que cabe ali, e um anel marca a estação no avião; o que não dá para levar com o resto aparece apagado e diz por quê. O ícone mostra o que cada coisa faz (tanque: contra veículos; alvo: guiada; pontos: submunições; avião: contra aeronaves), e o tooltip explica em detalhe, com os números: o dano e até onde ele chega (HARM), o alcance de um míssil (REACH), o que acontece com os soldados perto de uma bomba (MEN) e como ela é guiada (AIM). Embaixo do avião ficam o peso e quanto ainda cabe: pesado demais, ou duas coisas que não vão juntas, e não dá para carregar. **SAVE** guarda o seu entre as partidas, com o nome que você escrever em cima do avião; **DUPLICATE** faz outro igual para mudar. **LOAD IT** leva o mesmo tempo que rearmar e é pago como uma recarga. O próximo avião que você comprar vem com o último que você escolheu, carregado com o preço.
 
-## Recarga
+### Recarga
 
 Cada munição, foguete, míssil, bomba e lote de flares custa suprimento ao ser reposto: um Maverick 180, uma GBU-38 95, um foguete Hydra 15, uma munição de canhão 0,25 (o cartão mostra o preço de cada um quando você aponta para ele). O conserto é de graça. Sem suprimento suficiente ele espera na vaga, com NEEDS SUPPLY TO RELOAD no cartão, ou decola com o que já foi carregado se você apertar **TAKE OFF**. Ao escolher outro armamento, você paga só o que ainda não está a bordo.
 
@@ -71,7 +75,7 @@ Aponte para uma arma no cartão, ou para a linha dela, e ele diz o que ela faz e
 | CBU-87, RBK-500 / CBU-97 | bombas de fragmentação: soldados e veículos leves / veículos |
 | AIM-9M, R-73 | helicópteros e aviões |
 
-## Ordens
+### Ordens
 
 ![Em patrulha: ataca o que acha dentro do círculo azul](../img/air-patrol.png)
 
@@ -95,23 +99,23 @@ Sozinho, ele ataca primeiro o que o ameaça (veículos antiaéreos, soldados com
 
 Foguetes, bombas e canhão sem guia se espalham mais quando lançados do alto: voando baixo, ou no mergulho, são mais precisos. O A-10 e o Su-25 são mais estáveis nisso que o F-16 e o Su-35.
 
-## Sob fogo
+### Sob fogo
 
 Ele guarda na memória a antiaérea do inimigo: os veículos e os soldados com MANPADS que o seu lado vê, e todo lugar de onde atiraram nele, por dois minutos. Voando alto, a maioria não o alcança. Baixo, ele voa em volta dessas áreas. Em guarda, não ataca nada que esteja coberto por elas, a não ser que um Maverick alcance de fora. Se você mandar atacar algo lá dentro, ele vai, fazendo zigue-zague e soltando flares no caminho, mas guarda três flares para um míssil.
 
-Quando vem um míssil, ele vira de lado para ele e desce na hora. Perto do impacto solta flares, de novo se o míssil continuar vindo, e faz uma curva forte no último segundo. Cada uma dessas coisas é uma chance de o míssil perder o alvo (configurações). Contra um veículo antiaéreo ou um [Patriot](patriot.md) ele ainda pode cair: ache a antiaérea deles primeiro.
+Quando vem um míssil, ele vira de lado para ele e desce na hora. Perto do impacto solta flares, de novo se o míssil continuar vindo, e faz uma curva forte no último segundo. Cada uma dessas coisas é uma chance de o míssil perder o alvo (configurações). Contra um veículo antiaéreo ou um [Patriot](air-defence.md) ele ainda pode cair: ache a antiaérea deles primeiro.
 
-## O inimigo
+### O inimigo
 
 Com **The enemy has aircraft too**, o outro lado constrói um aeródromo com o próprio suprimento, compra aviões e os manda contra você; eles não soltam bombas. Você pode bombardear esse aeródromo, atirar nele e abrir crateras na pista; eles consertam como você. Só ficar em cima dele não faz nada. Por enquanto a opção vem desligada.
 
-## Configurações
+### Configurações
 
 <!-- settings:air_support -->
 | Configuração | Padrão | Limites | O que faz |
 |---|---|---|---|
 | **Price of aircraft (%)** | 100 | 0 a 300 | Do preço de cada um: A-10C 4000, F-16C 6000, Su-25SM3 2500, Su-35 6000 de suprimento. Pago quando você encomenda; volta se o avião não puder ser entregue. |
-| **Most aircraft you can have** | 2 | 1 a 2 | Em campo e encomendados, somados. Um aeródromo tem duas vagas. |
+| **Most aircraft you can have** | 2 | 1 a 4 | Em campo e encomendados, somados. Um aeródromo tem quatro vagas. |
 | **Time until an aircraft is there (s)** | 20 | 0 a 300 | Da encomenda até ele estar na vaga. |
 | **Aircraft need an airfield** | ligado |  | Ligado: só dá para comprar um avião com um aeródromo seu funcionando, e ele vive ali. Desligado: sem aeródromo ele vem da borda do mapa, sai por ela para rearmar e volta. O inimigo segue a mesma regra. |
 | **Price of an airfield (supply)** | 1200 | 0 a 10000 | Pago quando você o coloca no mapa. |
@@ -149,6 +153,7 @@ Com **The enemy has aircraft too**, o outro lado constrói um aeródromo com o p
 | **Cannon against vehicles: damage (points)** | 7 | 0.5 a 50 | Para cada acerto. Tanques têm de 360 a 600 pontos: uma rajada inteira tira uns 450. |
 | **Cannon against men: damage of a burst shell (points)** | 45 | 0 a 200 | Até 4,5 m, menos com a distância, e os seus também. Um soldado tem 100. Conta um tiro em cada três. 0: só o tiro do jogo. |
 | **Strength of missiles and bombs (%)** | 100 | 10 a 300 | Das bombas de 500 lb, bombas de fragmentação, foguetes guiados e Mavericks. A JDAM de 2000 lb é a do próprio jogo. |
+| **Weapon impact (%)** | 150 | 100 a 250 | Bombas, bombas de fragmentação e o canhão acertam mais forte e mais longe do que os números reais, e as explosões parecem maiores. 100 são os números reais. Os seus próprios soldados perto do alvo também são atingidos até essa distância. |
 | **The enemy has aircraft too** | desligado |  | O lado do computador constrói um aeródromo com o próprio suprimento, compra aviões e voa com eles. |
 | **Most aircraft of the enemy** | 2 | 1 a 4 | Parados no aeródromo dele e no ar, somados. |
 | **Size of the marks (%)** | 100 | 50 a 200 | As placas em cima de aviões e aeródromos. |
@@ -163,7 +168,7 @@ Com **The enemy has aircraft too**, o outro lado constrói um aeródromo com o p
 | **Part: fighting other aircraft** | ligado |  | Desligado: ele deixa helicópteros e aviões em paz. |
 <!-- /settings -->
 
-## Bom saber
+### Bom saber
 
 - Para jogar sem aeródromo, desligue **Aircraft need an airfield**. Os aviões passam a vir da borda do mapa e saem por ela para rearmar. Vale também para o inimigo.
 - Enquanto um avião seu está no ar, o jogo pode recusar o ataque aéreo dele mesmo, com A-10 ou Su-35.
@@ -174,10 +179,73 @@ Com **The enemy has aircraft too**, o outro lado constrói um aeródromo com o p
 - Só em partida de um jogador.
 - Não use ao mesmo tempo outro mod com aviões e aeródromos: você teria dois de cada coisa.
 
-### Loadouts (a tela)
+#### Loadouts (a tela)
 
 <!-- settings:loadout -->
 | Configuração | Padrão | Limites | O que faz |
 |---|---|---|---|
 | **Most loadouts of your own for each type** | 12 | 1 a 40 | Ficam guardados entre as partidas. |
 <!-- /settings -->
+
+## Ground Landing
+
+Helicópteros de transporte, como o UH-60, pousam em terreno aberto para deixar e buscar soldados, e os descem por corda num telhado.
+
+![O card do helicóptero com LAND ON GROUND e LAND + EXIT](../img/landing-card.png)
+
+### Pousar
+
+1. Selecione o helicóptero.
+2. Aperte **LAND ON GROUND** no card dele. Use **LAND + EXIT** para os soldados também descerem; o número é quantos estão a bordo.
+3. Clique no chão.
+
+Um círculo do tamanho do rotor acompanha o mouse. Verde: cabe. Vermelho: não cabe, e ele diz por quê: falta de espaço, terreno desnivelado, água ou um veículo no caminho. Nesse caso, o lugar mais próximo que serve aparece com um círculo verde, e é ele que o helicóptero usa.
+
+O botão direito ou <kbd>Esc</kbd> cancela.
+
+![O círculo de pouso: verde onde cabe, vermelho onde não cabe](../img/landing-circle.png)
+
+### Embarcar soldados
+
+**O helicóptero está no chão.** Selecione os soldados e clique com o botão direito em qualquer parte do corpo dele: o cursor de embarque aparece do nariz à cauda. Ele fica onde está, e eles vão até ele, por mais longe que seja. Se não houver lugar para todos, um aviso diz quantos ficam.
+
+**O helicóptero está em outro lugar.** Selecione os soldados e aperte **HELI PICKUP** no card deles. O helicóptero de transporte mais próximo com lugar pousa ao lado deles, e eles embarcam.
+
+**Entrar e sair.** No chão, cada soldado vai até a porta mais próxima, entra andando e senta perto dela; na saída, desce pela porta ou, no Chinook, pela rampa. Eles passam um atrás do outro e esperam a rampa baixar. Na saída vão agachados até sair de perto das portas, se afastam pelos lados e formam um círculo em volta do helicóptero, cada um olhando para fora. Uma ordem sua vale na hora.
+
+### Descer soldados num telhado
+
+1. Com o helicóptero no ar e soldados a bordo, aperte o **DISMOUNT** do jogo no card dele.
+2. Aponte para o chão ou para um prédio. Sobre um prédio, o círculo sobe até o telhado e mostra ROOF.
+3. Clique. Os homens descem pela corda ali.
+
+O **Chinook** não tem corda: DISMOUNT no ar pergunta onde pousar, e os homens saem andando ali.
+
+No chão, o DISMOUNT funciona como sempre: eles saem andando.
+
+![O círculo da corda no telhado de um prédio](../img/landing-roof.png)
+
+### Quanto tempo ele espera
+
+Em terreno aberto, o helicóptero fica parado até você dar uma ordem. Depois de 30 segundos sem nada para fazer, volta ao heliponto. Homens entrando, saindo ou a caminho recomeçam a contagem.
+
+### Configurações
+
+<!-- settings:heli_landing -->
+| Configuração | Padrão | Limites | O que faz |
+|---|---|---|---|
+| **After unloading** | stay | stay, take off, go back | `stay`: fica no chão. `take off`: decola e paira ali. `go back`: volta para onde estava quando você deu a ordem. |
+| **After picking up** | stay | stay, take off, go back | A mesma escolha, depois de buscar soldados. |
+| **Back to the helipad after (s)** | 30 | 0 a 600 | Em terreno aberto, sem nada para fazer por este tempo, volta ao heliponto. 0 = nunca. |
+| **Land this far from the soldiers (m)** | 18 | 12 a 60 | Onde ele pousa quando vem buscar homens, medido do meio do grupo. |
+| **Look for flat ground within (m)** | 25 | 0 a 80 | Se o lugar escolhido for apertado, usa o mais próximo que sirva até esta distância. |
+| **Give up on boarders after (s)** | 45 | 10 a 180 | Contado desde a última vez que algum deles chegou mais perto: ele espera enquanto estiverem vindo. |
+| **Land** | nenhum | qualquer tecla | O mesmo que o botão LAND ON GROUND. |
+| **Land and unload** | nenhum | qualquer tecla | O mesmo que o botão LAND + EXIT. |
+<!-- /settings -->
+
+### Bom saber
+
+- Depois da espera ele volta mesmo com soldados a bordo. Coloque 0 no tempo se quiser que ele nunca volte sozinho.
+- Enquanto ele cumpre uma dessas ordens, o [comboio](driving.md) que ele apoia não mexe nele. Depois, o comboio pode chamá-lo de volta.
+- Se o jogo tiver uma tecla para DISMOUNT, ela solta os homens na hora, sem perguntar onde.

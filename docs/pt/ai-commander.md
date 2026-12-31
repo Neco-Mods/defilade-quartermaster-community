@@ -19,7 +19,7 @@ Eles só sabem o que o lado deles viu, e pagam os mesmos preços que você.
 
 ## Que lado recebe o quê
 
-Um comandante da BLUFOR, contra você ou ao seu lado, compra os veículos americanos; um da REDFOR compra os russos. **Nenhum recebe veículo do outro lado.** Os dois também podem ter aeródromo e as aeronaves do lado deles, com **The enemy has aircraft too** ligado: veja [Apoio aéreo](air-support.md).
+Um comandante da BLUFOR, contra você ou ao seu lado, compra os veículos americanos; um da REDFOR compra os russos. **Nenhum recebe veículo do outro lado.** Os dois também podem ter aeródromo e as aeronaves do lado deles, com **The enemy has aircraft too** ligado: veja [Apoio aéreo](aviation.md).
 
 Um comandante aliado precisa ter suprimento próprio. Ele nunca gasta o seu nem move as suas unidades.
 

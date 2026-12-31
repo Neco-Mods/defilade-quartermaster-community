@@ -31,7 +31,7 @@ Its card says why. Most often an older mod that does the same job is on: turn it
 
 ## A vehicle drove into the river
 
-With [Copilot](copilot.md) on, vehicles cross on bridges, and one sent to a place in the river goes to the nearest bank. Check that Copilot and its setting **Every vehicle drives itself** are on: without them a vehicle ordered alone follows the game's own route, which sometimes crosses where it cannot. If they are on, please [report it](#report-a-problem).
+With [Copilot](driving.md) on, vehicles cross on bridges, and one sent to a place in the river goes to the nearest bank. Check that Copilot and its setting **Every vehicle drives itself** are on: without them a vehicle ordered alone follows the game's own route, which sometimes crosses where it cannot. If they are on, please [report it](#report-a-problem).
 
 ## Strange things after a reload
 

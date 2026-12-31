@@ -5,13 +5,14 @@
   const SAY = {
     en: { search: "Search the wiki", none: "Nothing found for", found: "Results for", shot: "Screenshot to come", missing: "This page is not written yet." },
     pt: { search: "Buscar na wiki", none: "Nada encontrado para", found: "Resultados para", shot: "Print a ser colocado", missing: "Esta página ainda não foi escrita." },
+    zh: { search: "搜索 wiki", none: "未找到", found: "搜索结果：", shot: "截图待补", missing: "此页面尚未写好。" },
   };
   const order = W.nav.flatMap((g) => g.pages);
   const $ = (id) => document.getElementById(id);
   let lang = "en", page = "home";
 
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\u3400-\u9fff]+/g, "-").replace(/^-|-$/g, "");
   const plain = (s) => s.replace(/<!--[\s\S]*?-->/g, "").replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
     .replace(/<\/?kbd>/g, "").replace(/[*`#>|]/g, " ").replace(/:?-{3,}:?/g, " ").replace(/\s+/g, " ");
   const titleOf = (l, p) => { const m = /^# (.+)$/m.exec((W.pages[l] || {})[p] || ""); return m ? m[1] : p; };
@@ -58,12 +59,12 @@
     const L = src.replace(/<!--[\s\S]*?-->\n?/g, "").split("\n");
     const out = [];
     const isList = (l) => /^ *(?:[-*]|\d+\.) /.test(l);
-    const starts = (l) => /^(#{1,3} |```|> ?|\||!\[)/.test(l) || isList(l);
+    const starts = (l) => /^(#{1,4} |```|> ?|\||!\[)/.test(l) || isList(l);
     for (let i = 0; i < L.length;) {
       const l = L[i];
       let m;
       if (!l.trim()) { i++; continue; }
-      if ((m = /^(#{1,3}) (.+)$/.exec(l))) {
+      if ((m = /^(#{1,4}) (.+)$/.exec(l))) {
         const n = m[1].length, id = slug(m[2]);
         out.push(n === 1 ? "<h1>" + inline(m[2]) + "</h1>" : `<h${n} id="${id}"><a href="#${lang}/${page}/${id}">${inline(m[2])}</a></h${n}>`);
         i++;
@@ -101,7 +102,7 @@
 
   // ---- the page, the menu, the search ----
   function frame() {
-    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : lang === "zh" ? "zh-CN" : "en";
     $("version").textContent = W.version;
     $("search").placeholder = SAY[lang].search;
     $("search-label").textContent = SAY[lang].search;

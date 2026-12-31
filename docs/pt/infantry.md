@@ -1,10 +1,50 @@
-# Blow Bridges
+# Infantaria
+
+Mais para os seus esquadrões, no card deles: snipers com munição anticarro, engenheiros que explodem pontes. Cada parte tem o seu próprio interruptor no painel.
+
+## AT Bullets
+
+Dá aos franco-atiradores algumas balas antitanque. Elas não destroem um veículo, mas podem matar o motorista e deixá-lo parado.
+
+![Cantos verdes em volta de um veículo inimigo ao alcance](../img/at-bullets-aim.png)
+
+### Dar o tiro
+
+1. Selecione um ou mais franco-atiradores. **AT BULLETS** aparece no card deles, com as balas que restam.
+2. Aperte o botão.
+3. Aponte para um veículo terrestre inimigo e olhe os cantos em volta dele:
+   - **Verde**: um dos selecionados pode atirar. A distância aparece.
+   - **Vermelho**: ninguém pode, e o motivo aparece: longe demais, sem linha de tiro limpa ou sem balas.
+4. Clique no veículo. Atira o franco-atirador mais próximo que puder.
+
+O botão direito, <kbd>Esc</kbd> ou um clique no chão vazio cancela.
+
+### O que um acerto faz
+
+Cada acerto tem uma chance de matar o motorista, 20% de início. Sem motorista o veículo para. Quando não houver mais ninguém dentro, dá para [capturá-lo](crew.md#capturar-um-veiculo).
+
+### Configurações
+
+<!-- settings:at_bullets -->
+| Configuração | Padrão | Limites | O que faz |
+|---|---|---|---|
+| **Chance to kill the driver (%)** | 20 | 0 a 100 | Chance de cada acerto matar o motorista. |
+| **Rounds per sniper** | 14 | 1 a 100 | Quantas balas antitanque cada franco-atirador leva. Elas não são repostas. |
+<!-- /settings -->
+
+### Bom saber
+
+- As balas são de cada homem e não são repostas.
+- O alcance é o da visão do próprio franco-atirador.
+- Não funciona em helicópteros.
+
+## Blow Bridges
 
 Seus engenheiros explodem uma ponte: colocam uma carga em cada vão, recuam, e você escolhe a hora de detonar.
 
 ![Engenheiros colocando cargas em uma ponte](../img/blow-bridges.png)
 
-## Como usar
+### Como usar
 
 1. Selecione um squad com engenheiros.
 2. Aperte **BLOW BRIDGE** no card do squad e clique em uma ponte. `Esc` ou o botão direito desiste.
@@ -13,7 +53,7 @@ Seus engenheiros explodem uma ponte: colocam uma carga em cada vão, recuam, e v
 
 Os quadrados sobre a ponte mostram cada carga: vazia, em andamento, no lugar.
 
-## Como detonar
+### Como detonar
 
 Clique com o botão direito na placa sobre a ponte, **READY TO BLOW**. O menu vale só para aquela ponte, e ninguém precisa estar selecionado:
 
@@ -29,13 +69,13 @@ Não precisa esperar a última carga: o menu também abre em **CHARGES 2/4** e d
 
 > O timer não pergunta antes de explodir. Quem estiver na ponte vai junto.
 
-## Bom saber
+### Bom saber
 
 - As cargas no lugar continuam lá mesmo que os engenheiros morram.
 - Dê outra ordem a um dos homens e ele larga o trabalho.
 - Não tem volta: um vão derrubado fica no chão até o fim da partida.
 
-## Configurações
+### Configurações
 
 <!-- settings:blow_bridges -->
 | Configuração | Padrão | Limites | O que faz |

@@ -1,10 +1,14 @@
-# Patriot
+# Defesa antiaérea
+
+Baterias que derrubam o que voa. O Patriot está descrito aqui; o NASAMS e o S-400 são comprados e montados na [garagem](garage.md).
+
+## Patriot
 
 Uma bateria antiaérea de seis caminhões da BLUFOR, comprada e comandada como uma unidade só. Protege o terreno em volta contra foguetes, bombas, mísseis e aeronaves.
 
 ![Um lançador preparado, com os tubos erguidos](../img/patriot-ready.png)
 
-## Os seis caminhões
+### Os seis caminhões
 
 | Caminhão | Função |
 |---|---|
@@ -16,7 +20,7 @@ Uma bateria antiaérea de seis caminhões da BLUFOR, comprada e comandada como u
 
 > **Em construção.** Os lançadores precisam do caminhão de munição, do radar e da estação de controle. Perder as antenas ainda não muda nada.
 
-## Conseguir um
+### Conseguir um
 
 1. Tenha uma fábrica abastecida.
 2. Abra a aba de veículos da barra de compra e aperte **Patriot**. Custa 4000 de suprimento.
@@ -28,7 +32,7 @@ No sandbox há também um botão **PATRIOT** acima da barra de ordens: aperte e 
 
 ![O Patriot na barra de compra](../img/patriot-buy.png)
 
-## Usar
+### Usar
 
 - **Um clique seleciona os seis.** <kbd>Alt</kbd>+clique seleciona um só.
 - **O card PATRIOT BATTERY** aparece quando ela está toda selecionada: estado, abates, lançadores prontos, mísseis, reserva e o que cada caminhão está fazendo. Os botões **SET UP / PACK UP**, **FACE** e **HOLD FIRE** ficam nele. Clique numa linha para selecionar só aquele caminhão.
@@ -43,7 +47,7 @@ No sandbox há também um botão **PATRIOT** acima da barra de ordens: aperte e 
 - **Cada lançador atira sozinho** quando o card mostra **READY** e ele tem tripulação, e só depois que o radar e a estação de controle da bateria também estão montados: até lá ele mostra **WAITS FOR RADAR** ou **WAITS FOR CONTROL**, e sem eles **NO RADAR** ou **NO CONTROL**. O míssil persegue o alvo e dá a volta se passar direto.
 - **HOLD FIRE**: aperte no card. Vale para todas as baterias. Clique de novo para liberar o fogo.
 
-## Em que ele atira
+### Em que ele atira
 
 Nesta ordem:
 
@@ -53,13 +57,13 @@ Nesta ordem:
 
 Cada lançador tem quatro mísseis e gira os tubos para o alvo antes de atirar. Quando acabam, ou depois de 15 segundos sem atirar, ele repõe um a um com os oito do caminhão de munição, que precisa estar montado a até 110 metros. Vazio, ou com menos de quatro e tudo quieto, o caminhão vai sozinho buscar mais na base mais próxima e volta com oito para a sua vaga. No sandbox, se não houver nenhuma base, a reserva volta em 45 segundos.
 
-## Onde colocar
+### Onde colocar
 
 - Atrás da sua linha, para a área protegida cobrir o que importa.
 - Em terreno aberto, de uns 75 por 50 metros. Onde não há espaço, os caminhões usam o lugar livre mais próximo.
 - São caminhões. Mantenha infantaria e tanques inimigos longe deles.
 
-## Configurações
+### Configurações
 
 <!-- settings:patriot -->
 | Configuração | Padrão | Limites | O que faz |
@@ -81,15 +85,15 @@ Cada lançador tem quatro mísseis e gira os tubos para o alvo antes de atirar. 
 | **Flight time of a missile (s)** | 14 | 5 a 40 | Por quanto tempo ele persegue o alvo, dando a volta quando passa direto. |
 <!-- /settings -->
 
-## Bom saber
+### Bom saber
 
 - Ao montar, os caminhões entram um de cada vez quando o caminho de um cruza o do outro. Pode levar uns dois minutos.
 - As ruas por onde ela passa são escolhidas pensando em caminhões longos: estrada primeiro, longe de paredes, campo só onde não há estrada.
 - O círculo amarelo de um lançador selecionado é menor que o caminhão.
 - Para o jogo, os lançadores são veículos antiaéreos, e o inimigo os trata assim.
 - Um comandante inimigo da BLUFOR também pode comprar, com o [Comandante da IA](ai-commander.md) ligado.
-- Com o [Comboio](convoy.md) desligado, os caminhões andam um por um e não ocupam os lugares.
+- Com o [Comboio](driving.md) desligado, os caminhões andam um por um e não ocupam os lugares.
 
-## Créditos
+### Créditos
 
 Modelo do lançador: ["MIM-104 Patriot Air Defense System"](https://sketchfab.com/3d-models/mim-104-patriot-air-defense-system-95e1e402426f4ddcb543af7a0455cf05), de MirzaArrafiERV_45, com licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) na página dele. Mudanças para o jogo: separado em peças móveis, repintado, posto atrás de outro caminhão, animado.

@@ -10,7 +10,7 @@ What the features do together, in situations you will meet.
 4. Give one move order.
 5. Near the enemy, change to **WEDGE** and choose **BOUND** for the last stretch: half of them always covers the other half.
 
-More in [Vehicle Convoy](convoy.md).
+More in [Vehicle Convoy](driving.md).
 
 ## Save a disabled tank
 
@@ -37,7 +37,7 @@ Crewmen make the best use of it, but any soldier can drive it home.
 3. Press **DISMOUNT**, point at the roof and click.
 4. To bring them back, let them come down, or meet them on the ground with **LAND ON GROUND**.
 
-More in [Ground Landing](ground-landing.md).
+More in [Ground Landing](aviation.md).
 
 ## Call in a strike for the convoy
 

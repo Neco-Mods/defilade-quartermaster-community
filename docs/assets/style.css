@@ -4,13 +4,14 @@
   --ground: #151613; --side: #1b1c18; --raised: #22231f; --hover: #2a2b26;
   --ink: #e6e4dc; --body: #c9c6bc; --mute: #8f8c82; --line: #2f302b; --line-2: #3b3c36;
   --amber: #d8a43e; --amber-dim: rgba(216, 164, 62, .55);
-  --head: "Bahnschrift", "DIN Alternate", "DIN Condensed", "Barlow Semi Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
-  --text: -apple-system, "Segoe UI", system-ui, Roboto, "Helvetica Neue", sans-serif;
+  --head: "Bahnschrift", "DIN Alternate", "DIN Condensed", "Barlow Semi Condensed", "Roboto Condensed", "Arial Narrow", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --text: -apple-system, "Segoe UI", system-ui, Roboto, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   --mono: ui-monospace, "SF Mono", Consolas, "Cascadia Mono", monospace;
   --bar: 52px; --menu: 264px;
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--bar) + 16px); background: var(--ground); }
+:lang(zh) h1, :lang(zh) #page h2, :lang(zh) #page h3, :lang(zh) #page h4 { letter-spacing: .02em; }      /* Chinese has no capitals to space */
 body { margin: 0; min-height: 100vh; color: var(--body); font: 16px/1.65 var(--text); background: var(--ground); -webkit-font-smoothing: antialiased; }
 a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--amber-dim); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--amber); text-decoration-color: var(--amber); }
@@ -73,7 +74,8 @@ h1 + p { color: var(--ink); font-size: 18px; line-height: 1.55; }
   color: var(--ink); font: 600 23px/1.2 var(--head); letter-spacing: .07em; text-transform: uppercase;
 }
 #page h3 { margin: 30px 0 6px; color: var(--ink); font: 600 17px/1.3 var(--head); letter-spacing: .05em; text-transform: uppercase; }
-#page h2 a, #page h3 a { color: inherit; text-decoration: none; }
+#page h4 { margin: 22px 0 4px; color: var(--ink); font: 600 15px/1.3 var(--head); letter-spacing: .04em; }      /* a section inside a part of a group's page */
+#page h2 a, #page h3 a, #page h4 a { color: inherit; text-decoration: none; }
 p, ul, ol { margin: 12px 0; }
 ul, ol { padding-left: 22px; }
 li { margin: 6px 0; padding-left: 2px; }

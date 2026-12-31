@@ -19,7 +19,7 @@ Cada feature tem um cartão:
 | BLOCKED | Algo está no caminho. O cartão diz o quê: em geral, um mod antigo que faz o mesmo trabalho. |
 | ERROR, INVALID | Não conseguiu começar. O cartão mostra o motivo. |
 
-O cartão **Units** é a base dos veículos novos. Desligá-lo leva junto a [Garagem](garage.md), o [Patriot](patriot.md), o [Apoio aéreo](air-support.md), o [Comandante da IA](ai-commander.md) e os [Testes de motorista](driver-tests.md). Do mesmo jeito, o [Comboio](convoy.md) e os Testes de motorista precisam do [Copilot](copilot.md).
+O cartão **Units** é a base dos veículos novos. Desligá-lo leva junto a [Garagem](garage.md), o [Patriot](air-defence.md), o [Apoio aéreo](aviation.md), o [Comandante da IA](ai-commander.md) e os [Testes de motorista](driving.md). Do mesmo jeito, o [Comboio](driving.md) e os Testes de motorista precisam do [Copilot](driving.md).
 
 ## Mudar configurações
 
@@ -39,7 +39,7 @@ As teclas também são configurações. Clique na tecla e aperte a combinação 
 
 ## Outras páginas
 
-- **Mods**: os seus outros mods. Veja [Mod Manager](mod-manager.md).
+- **Mods**: os seus outros mods. Veja [Mod Manager](toolbox.md).
 - **Host settings**: a tecla do painel, a opacidade do fundo e o botão no Mod Dock.
 - **Diagnostics**: para descobrir o que deu errado. Você não precisa dela para jogar.
 

@@ -1,8 +1,8 @@
 [
-  { "group": { "en": "Start here", "pt": "Comece aqui" }, "pages": ["home", "install", "panel", "playing"] },
-  { "group": { "en": "Vehicles and aircraft", "pt": "Veículos e aeronaves" }, "pages": ["garage", "air-support", "patriot"] },
-  { "group": { "en": "Command", "pt": "Comando" }, "pages": ["convoy", "copilot", "crew", "ai-commander", "ground-landing", "supply-route"] },
-  { "group": { "en": "Battlefield", "pt": "Campo de batalha" }, "pages": ["blow-bridges", "at-bullets", "steep-shot-guard"] },
-  { "group": { "en": "Tools", "pt": "Ferramentas" }, "pages": ["performance", "mod-manager", "photo-mode", "driver-tests"] },
-  { "group": { "en": "Help", "pt": "Ajuda" }, "pages": ["troubleshooting"] }
+  {"group": {"en": "Start here", "pt": "Comece aqui", "zh": "入门"}, "pages": ["home", "install", "panel", "playing"]},
+  {"group": {"en": "Vehicles and aircraft", "pt": "Veículos e aeronaves", "zh": "载具与飞机"}, "pages": ["garage", "aviation", "air-defence"]},
+  {"group": {"en": "Command", "pt": "Comando", "zh": "指挥"}, "pages": ["driving", "crew", "ai-commander", "supply-route"]},
+  {"group": {"en": "Battlefield", "pt": "Campo de batalha", "zh": "战场"}, "pages": ["infantry"]},
+  {"group": {"en": "Tools", "pt": "Ferramentas", "zh": "工具"}, "pages": ["toolbox"]},
+  {"group": {"en": "Help", "pt": "Ajuda", "zh": "帮助"}, "pages": ["troubleshooting"]}
 ]

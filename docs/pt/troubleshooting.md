@@ -31,7 +31,7 @@ O cartão dela diz por quê. Em geral, há um mod antigo ligado que faz o mesmo 
 
 ## Um veículo entrou no rio
 
-Com o [Copilot](copilot.md) ligado, os veículos atravessam pelas pontes, e um que for mandado para dentro do rio vai para a margem mais próxima. Confira se o Copilot e a opção **Every vehicle drives itself** dele estão ligados: sem eles, um veículo mandado sozinho segue a rota do próprio jogo, que às vezes atravessa onde não dá. Se estiverem ligados, [relate o problema](#relatar-um-problema).
+Com o [Copilot](driving.md) ligado, os veículos atravessam pelas pontes, e um que for mandado para dentro do rio vai para a margem mais próxima. Confira se o Copilot e a opção **Every vehicle drives itself** dele estão ligados: sem eles, um veículo mandado sozinho segue a rota do próprio jogo, que às vezes atravessa onde não dá. Se estiverem ligados, [relate o problema](#relatar-um-problema).
 
 ## Coisas estranhas depois de recarregar
 

@@ -1,6 +1,6 @@
 # Quartermaster para Defilade: a página da comunidade
 
-*[English](README.md)*
+*[English](README.md) · 中文：[wiki](https://neco-mods.github.io/defilade-quartermaster-community/#zh/home)*
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@ O código do mod não é desenvolvido aqui: esta página é para quem joga.
 
 ---
 
-## Quartermaster 0.2.0
+## Quartermaster 0.3.0
 
 Veículos que andam como uma unidade só, tripulações que salvam seus tanques, aviões com aeródromo próprio, um Chinook que leva veículos e 63 veículos, 31 americanos e 32 russos: os 54 da garagem para montar do seu jeito, os cinco tipos de caminhão da bateria Patriot e quatro jatos. Cada feature pode ser desligada e configurada durante a partida.
 
