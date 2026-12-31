@@ -1,0 +1,24 @@
+name: Feature request / Pedido de função
+description: Something Quartermaster could do, or a vehicle it could have. / Algo que o Quartermaster poderia fazer, ou um veículo que poderia ter.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Not sure yet? Talk it over in Discussions first. / Ainda não tem certeza? Converse primeiro nas Discussions.
+  - type: textarea
+    id: want
+    attributes:
+      label: What you would like / O que você gostaria
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What for / Para quê
+      description: The moment in a battle where you miss it. / O momento da batalha em que faz falta.
+  - type: input
+    id: about
+    attributes:
+      label: Feature or vehicle / Feature ou veículo
+      placeholder: "Garage, Convoy, T-90M, ..."

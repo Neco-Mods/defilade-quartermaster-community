@@ -1,0 +1,6 @@
+[
+  { "group": { "en": "Start here", "pt": "Comece aqui" }, "pages": ["home", "install", "panel"] },
+  { "group": { "en": "Vehicles", "pt": "Veículos" }, "pages": ["garage", "patriot"] },
+  { "group": { "en": "Features", "pt": "Features" }, "pages": ["convoy", "copilot", "driver-tests", "crew", "ground-landing", "at-bullets", "air-support", "supply-route", "mod-manager", "performance", "steep-shot-guard", "photo-mode", "blow-bridges", "ai-commander"] },
+  { "group": { "en": "In the field", "pt": "Em campo" }, "pages": ["playing", "troubleshooting"] }
+]

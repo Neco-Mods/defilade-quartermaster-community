@@ -1,0 +1,82 @@
+name: Bug report / Relato de bug
+description: Something of Quartermaster does not work as it should. / Algo do Quartermaster não funciona como deveria.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The game's log tells us most of what happened: please attach it. / Obrigado. O log do jogo conta quase tudo o que aconteceu: anexe-o, por favor.
+  - type: input
+    id: version
+    attributes:
+      label: Quartermaster version / Versão do Quartermaster
+      description: On the title of the panel (F8), or in mod.json. / No título do painel (F8), ou no mod.json.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Defilade version / Versão do Defilade
+      description: In the main menu. / No menu principal.
+      placeholder: "v0.1.283"
+    validations:
+      required: true
+  - type: input
+    id: se
+    attributes:
+      label: DefiladeSE version / Versão do DefiladeSE
+      placeholder: "1.1.3"
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Feature
+      description: Which one it is about, if you know. / De qual se trata, se você souber.
+      options:
+        - AI commander
+        - AT Bullets
+        - Blow Bridges
+        - Close air support
+        - Copilot
+        - Crew
+        - Driver tests
+        - Garage
+        - Ground Landing
+        - Loadouts
+        - Mod Manager
+        - Patriot
+        - Performance
+        - Photo Mode
+        - Steep Shot Guard
+        - Supply route
+        - Units
+        - Vehicle Convoy
+        - Not sure / Não sei
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / O que aconteceu
+      description: What you did, what you expected and what happened, with the time on the clock. / O que você fez, o que esperava e o que aconteceu, com a hora do relógio.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods on / Outros mods ligados
+      placeholder: "Call to Defilade, ..."
+  - type: dropdown
+    id: play
+    attributes:
+      label: Match / Partida
+      options:
+        - Single player
+        - Multiplayer
+  - type: textarea
+    id: log
+    attributes:
+      label: godot.log
+      description: |
+        Drag the file here. It is in the `logs` folder next to `mods`. The game starts a new one each time: copy it before you play again.
+        Arraste o arquivo para cá. Fica na pasta `logs`, ao lado de `mods`. O jogo começa um novo a cada vez: copie antes de jogar de novo.
+    validations:
+      required: true

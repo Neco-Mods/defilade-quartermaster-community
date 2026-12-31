@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and questions / Ideias e dúvidas
+    url: https://github.com/Neco-Mods/defilade-quartermaster-community/discussions
+    about: Talk it over with other players. / Converse com outros jogadores.
+  - name: When something goes wrong / Quando algo dá errado
+    url: https://neco-mods.github.io/defilade-quartermaster-community/#en/troubleshooting
+    about: The wiki's Troubleshooting page answers the common cases. / A página Troubleshooting da wiki responde os casos comuns.

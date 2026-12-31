@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quartermaster</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="bar">
+  <button id="menu" class="tile" aria-controls="side" aria-expanded="false">Menu</button>
+  <a class="brand" href="#"><span class="chevrons" aria-hidden="true"></span>QUARTERMASTER <small id="version"></small></a>
+  <label class="search"><span class="sr" id="search-label"></span><input id="search" type="search" autocomplete="off"></label>
+  <div class="langs" role="group" aria-label="Language / Idioma">
+    <button class="tile" data-lang="en" lang="en">EN</button><button class="tile" data-lang="pt" lang="pt">PT</button>
+  </div>
+</header>
+<div class="layout">
+  <nav id="side" class="pane"></nav>
+  <main id="page" class="pane" tabindex="-1"></main>
+</div>
+<noscript><p class="pane">This site needs JavaScript.</p></noscript>
+<script src="content.js"></script>
+<script src="assets/wiki.js"></script>
+</body>
+</html>
